@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:gravity="center_horizontal"
+    android:background="#F5F5F5">
+
+    <!-- 标题 -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="性能监控 SDK 测试"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#333333"
+        android:layout_marginBottom="30dp"/>
+
+    <!-- 流畅性数据 -->
+    <TextView
+        android:id="@+id/tv_fluency_data"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="流畅性数据：\nFPS: --\n丢帧率: --\n严重卡顿: --"
+        android:textSize="16sp"
+        android:textColor="#333333"
+        android:padding="16dp"
+        android:background="#FFFFFF"
+        android:layout_marginBottom="20dp"
+        android:elevation="2dp"/>
+
+    <!-- ANR信息 -->
+    <TextView
+        android:id="@+id/tv_anr_info"
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:text="ANR 信息：无"
+        android:textSize="14sp"
+        android:textColor="#333333"
+        android:padding="16dp"
+        android:background="#FFFFFF"
+        android:layout_marginBottom="20dp"
+        android:elevation="2dp"
+        android:gravity="start|top"/>
+
+
+    <!-- 触发ANR按钮（带悬浮+点击态） -->
+    <Button
+        android:id="@+id/btn_trigger_anr"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="触发 ANR (主线程阻塞3秒)"
+        android:textSize="16sp"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/btn_click_style"
+        android:layout_marginBottom="10dp"
+        android:elevation="2dp"
+        android:focusable="true"
+        android:clickable="true"/>
+
+    <!-- 触发卡顿按钮（带悬浮+点击态） -->
+    <Button
+        android:id="@+id/btn_trigger_lag"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="触发卡顿 (CPU 100%)"
+        android:textSize="16sp"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/btn_click_style"
+        android:layout_marginBottom="10dp"
+        android:elevation="2dp"
+        android:focusable="true"
+        android:clickable="true"/>
+
+    <!-- 停止监控按钮（带悬浮+点击态） -->
+    <Button
+        android:id="@+id/btn_stop_monitor"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="停止监控"
+        android:textSize="16sp"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/btn_click_style"
+        android:elevation="2dp"
+        android:focusable="true"
+        android:clickable="true"/>
+
+</LinearLayout>
+
+<!--<?xml version="1.0" encoding="utf-8"?>-->
+<!--<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"-->
+<!--    android:layout_width="match_parent"-->
+<!--    android:layout_height="match_parent"-->
+<!--    android:orientation="vertical"-->
+<!--    android:padding="20dp"-->
+<!--    android:gravity="center_horizontal">-->
+
+<!--    &lt;!&ndash; 标题 &ndash;&gt;-->
+<!--    <TextView-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:text="性能监控 SDK 测试"-->
+<!--        android:textSize="24sp"-->
+<!--        android:textStyle="bold"-->
+<!--        android:layout_marginBottom="30dp"/>-->
+
+<!--    &lt;!&ndash; 流畅性数据 &ndash;&gt;-->
+<!--    <TextView-->
+<!--        android:id="@+id/tv_fluency_data"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:text="流畅性数据：\nFPS: 60\n丢帧率: 0.00%\n严重卡顿次数: 0"-->
+<!--        android:textSize="16sp"-->
+<!--        android:padding="16dp"-->
+<!--        android:background="#F0F0F0"-->
+<!--        android:layout_marginBottom="20dp"/>-->
+
+<!--    &lt;!&ndash; ANR信息 &ndash;&gt;-->
+<!--    <TextView-->
+<!--        android:id="@+id/tv_anr_info"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="120dp"-->
+<!--        android:text="ANR 信息：无"-->
+<!--        android:textSize="14sp"-->
+<!--        android:padding="16dp"-->
+<!--        android:background="#FFF0F0"-->
+<!--        android:layout_marginBottom="20dp"-->
+<!--        android:gravity="start|top"/>-->
+
+<!--    &lt;!&ndash; 触发ANR按钮 &ndash;&gt;-->
+<!--    <Button-->
+<!--        android:id="@+id/btn_trigger_anr"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:text="触发 ANR (主线程阻塞3秒)"-->
+<!--        android:layout_marginBottom="10dp"/>-->
+
+<!--    &lt;!&ndash; 触发卡顿按钮 &ndash;&gt;-->
+<!--    <Button-->
+<!--        android:id="@+id/btn_trigger_lag"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:text="触发卡顿 (CPU 密集计算)"-->
+<!--        android:layout_marginBottom="10dp"/>-->
+
+<!--    &lt;!&ndash; 停止监控按钮 &ndash;&gt;-->
+<!--    <Button-->
+<!--        android:id="@+id/btn_stop_monitor"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:text="停止监控"/>-->
+
+<!--</LinearLayout>-->
+

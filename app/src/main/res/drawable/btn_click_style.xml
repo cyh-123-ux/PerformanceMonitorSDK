@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 1. 点击态（优先级最高） -->
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <solid android:color="#FF3300"/> <!-- 深红色 -->
+            <corners android:radius="8dp"/>
+        </shape>
+    </item>
+    <!-- 2. 悬浮态（鼠标放上去） -->
+    <item android:state_hovered="true">
+        <shape android:shape="rectangle">
+            <solid android:color="#FF9900"/> <!-- 橙黄色 -->
+            <corners android:radius="8dp"/>
+        </shape>
+    </item>
+    <!-- 3. 正常态 -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#2196F3"/> <!-- 蓝色 -->
+            <corners android:radius="8dp"/>
+        </shape>
+    </item>
+</selector>
